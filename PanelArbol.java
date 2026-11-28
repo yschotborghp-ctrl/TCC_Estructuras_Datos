@@ -10,7 +10,7 @@
  *   debo señalarlo claramente con una cita apropiada en los comentarios de mi programa.
  * - No copio y pego código de IA generativa sin analizarlo.
  *
- *  Rey David Borrego Pérez - 7502410022
+ *  Rey David Borrego Pérez - 750241002251
  * Yeiner Andres Schotborgh Payares - 75024200
  *
  ****************************************************************************/
