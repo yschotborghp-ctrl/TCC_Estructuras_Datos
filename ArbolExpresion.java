@@ -10,8 +10,8 @@
  *   debo señalarlo claramente con una cita apropiada en los comentarios de mi programa.
  * - No copio y pego código de IA generativa sin analizarlo.
  *
- * Rey David Borrego Pérez - CÓDIGO ESTUDIANTIL PENDIENTE (integrante 1)
- * NOMBRE Y CÓDIGO PENDIENTES (integrante 2, si aplica)
+ * Rey David Borrego Pérez - 7502410022
+ * Yeiner Andres Schotborgh Payares - 7502420051
  *
  ****************************************************************************/
 
