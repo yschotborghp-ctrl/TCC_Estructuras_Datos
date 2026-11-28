@@ -1,0 +1,9 @@
+[PASA] Operandos de varios digitos y decimales
+[PASA] La conversion conserva los tokens
+[PASA] Los operadores de igual precedencia son asociativos a la izquierda
+[PASA] Una expresion postfija vacia produce arbol nulo
+[PASA] Una expresion postfija incompleta se rechaza
+Historial guardado: 1 registros.
+[PASA] El historial binario de expresiones fue creado
+RESULTADO COMPLEMENTARIO: 6 / 6
+

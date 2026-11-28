@@ -1,0 +1,10 @@
+[PASA] La matriz crece por encima de 10 vertices
+[PASA] Dijkstra funciona despues de ampliar la matriz
+[PASA] Eliminar un vertice intermedio conserva las otras aristas
+[PASA] No se aceptan vertices duplicados
+[PASA] Dijkstra reporta correctamente que no existe ruta
+[PASA] BFS con origen inexistente retorna lista vacia
+Historial guardado: 1 registros.
+[PASA] El historial binario de rutas fue creado
+RESULTADO COMPLEMENTARIO: 7 / 7
+
